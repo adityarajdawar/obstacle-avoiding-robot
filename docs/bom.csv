@@ -1,0 +1,15 @@
+Item,Quantity,Approx price each (INR),Approx total (INR),Notes
+Arduino Uno R3 (clone) with USB cable,1,450,450,A Nano works too with the same pin numbers
+HC-SR04 ultrasonic sensor,1,70,70,
+SG90 micro servo,1,110,110,Comes with screws and arms
+HC-SR04 mounting bracket for SG90,1,40,40,Or cardboard and double sided tape
+L298N motor driver module,1,150,150,
+2WD chassis kit with 2 BO motors + 2 wheels + caster wheel,1,350,350,Motors and wheels are usually in the kit
+18650 Li-ion cell (protected),2,200,400,Buy from a known shop. Very cheap ones are often fake
+2x 18650 battery holder (series),1,40,40,
+2S BMS protection board,1,60,60,Only needed if the cells have no protection
+ON/OFF switch,1,15,15,
+Jumper wires (male-female and male-male),1,100,100,One set
+470 uF capacitor (10 V or more),1,10,10,Against servo jitter
+Li-ion charger for 18650,1,250,250,Skip it if somebody has one
+Total (approx),,,2045,Rough prices. Check Robu.in or your local market

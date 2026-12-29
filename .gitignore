@@ -1,0 +1,15 @@
+# Arduino build files
+build/
+*.hex
+*.elf
+*.eep
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
